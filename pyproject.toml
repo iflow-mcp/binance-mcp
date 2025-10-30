@@ -1,5 +1,5 @@
 [project]
-name = "binance-mcp-server"
+name = "iflow-mcp_binance-mcp-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "mcp[cli]>=1.6.0",
     "requests>=2.32.3",
 ]
+
+[project.scripts]
+binance-mcp-server = "binance:main"
